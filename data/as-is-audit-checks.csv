@@ -1,0 +1,229 @@
+card_id,card,code,check,block,severity,result
+c1,GameSir X5 Lite,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Pass
+c1,GameSir X5 Lite,T2,Brand/model missing or inconsistent,Title,Critical,Pass
+c1,GameSir X5 Lite,T3,Title longer than 150 characters,Title,Major,Pass
+c1,GameSir X5 Lite,T4,"Not in Ukrainian, or hidden characters",Title,Major,Fail
+c1,GameSir X5 Lite,T5,"Spelling, brand case, numerals",Title,Minor,Pass
+c1,GameSir X5 Lite,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Pass
+c1,GameSir X5 Lite,S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c1,GameSir X5 Lite,S2,Template meta description,SEO,Minor,Pass
+c1,GameSir X5 Lite,S3,URL does not match the product,SEO,Major,Pass
+c1,GameSir X5 Lite,D1,Description facts contradict the title or attributes,Description,Critical,Pass
+c1,GameSir X5 Lite,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c1,GameSir X5 Lite,D3,No specifications or package contents,Description,Major,Fail
+c1,GameSir X5 Lite,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c1,GameSir X5 Lite,D6,No factual lead paragraph,Description,Minor,Pass
+c1,GameSir X5 Lite,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c1,GameSir X5 Lite,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c1,GameSir X5 Lite,A2,Attributes contradict the title,Attributes,Critical,Pass
+c1,GameSir X5 Lite,A3,Values not in Ukrainian or without units,Attributes,Major,Fail
+c1,GameSir X5 Lite,A4,Meaningless or merged attributes,Attributes,Major,Pass
+c1,GameSir X5 Lite,P1,Main photo not on a light background,Photos,Critical,Pass
+c1,GameSir X5 Lite,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c1,GameSir X5 Lite,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c1,GameSir X5 Lite,P4,Photo does not match the variant,Photos,Critical,Pass
+c1,GameSir X5 Lite,P5,Fewer than 4 angles,Photos,Minor,Pass
+c1,GameSir X5 Lite,P6,Photo without alt text,Photos,Minor,Pass
+c2,GravaStar Mercury M1 Pro,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Fail
+c2,GravaStar Mercury M1 Pro,T2,Brand/model missing or inconsistent,Title,Critical,Pass
+c2,GravaStar Mercury M1 Pro,T3,Title longer than 150 characters,Title,Major,Pass
+c2,GravaStar Mercury M1 Pro,T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c2,GravaStar Mercury M1 Pro,T5,"Spelling, brand case, numerals",Title,Minor,Pass
+c2,GravaStar Mercury M1 Pro,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Pass
+c2,GravaStar Mercury M1 Pro,S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c2,GravaStar Mercury M1 Pro,S2,Template meta description,SEO,Minor,Fail
+c2,GravaStar Mercury M1 Pro,S3,URL does not match the product,SEO,Major,Pass
+c2,GravaStar Mercury M1 Pro,D1,Description facts contradict the title or attributes,Description,Critical,Pass
+c2,GravaStar Mercury M1 Pro,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c2,GravaStar Mercury M1 Pro,D3,No specifications or package contents,Description,Major,Fail
+c2,GravaStar Mercury M1 Pro,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c2,GravaStar Mercury M1 Pro,D6,No factual lead paragraph,Description,Minor,Fail
+c2,GravaStar Mercury M1 Pro,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c2,GravaStar Mercury M1 Pro,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c2,GravaStar Mercury M1 Pro,A2,Attributes contradict the title,Attributes,Critical,Pass
+c2,GravaStar Mercury M1 Pro,A3,Values not in Ukrainian or without units,Attributes,Major,Fail
+c2,GravaStar Mercury M1 Pro,A4,Meaningless or merged attributes,Attributes,Major,Pass
+c2,GravaStar Mercury M1 Pro,P1,Main photo not on a light background,Photos,Critical,Pass
+c2,GravaStar Mercury M1 Pro,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c2,GravaStar Mercury M1 Pro,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c2,GravaStar Mercury M1 Pro,P4,Photo does not match the variant,Photos,Critical,Pass
+c2,GravaStar Mercury M1 Pro,P5,Fewer than 4 angles,Photos,Minor,Pass
+c2,GravaStar Mercury M1 Pro,P6,Photo without alt text,Photos,Minor,Fail
+c3,Honcam A3705,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Pass
+c3,Honcam A3705,T2,Brand/model missing or inconsistent,Title,Critical,Pass
+c3,Honcam A3705,T3,Title longer than 150 characters,Title,Major,Pass
+c3,Honcam A3705,T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c3,Honcam A3705,T5,"Spelling, brand case, numerals",Title,Minor,Pass
+c3,Honcam A3705,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Fail
+c3,Honcam A3705,S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c3,Honcam A3705,S2,Template meta description,SEO,Minor,Pass
+c3,Honcam A3705,S3,URL does not match the product,SEO,Major,Pass
+c3,Honcam A3705,D1,Description facts contradict the title or attributes,Description,Critical,Pass
+c3,Honcam A3705,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c3,Honcam A3705,D3,No specifications or package contents,Description,Major,Fail
+c3,Honcam A3705,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c3,Honcam A3705,D6,No factual lead paragraph,Description,Minor,Pass
+c3,Honcam A3705,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c3,Honcam A3705,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c3,Honcam A3705,A2,Attributes contradict the title,Attributes,Critical,Pass
+c3,Honcam A3705,A3,Values not in Ukrainian or without units,Attributes,Major,Pass
+c3,Honcam A3705,A4,Meaningless or merged attributes,Attributes,Major,Fail
+c3,Honcam A3705,P1,Main photo not on a light background,Photos,Critical,Pass
+c3,Honcam A3705,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c3,Honcam A3705,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c3,Honcam A3705,P4,Photo does not match the variant,Photos,Critical,Pass
+c3,Honcam A3705,P5,Fewer than 4 angles,Photos,Minor,Pass
+c3,Honcam A3705,P6,Photo without alt text,Photos,Minor,Pass
+c4,Mould King 18001,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Pass
+c4,Mould King 18001,T2,Brand/model missing or inconsistent,Title,Critical,Pass
+c4,Mould King 18001,T3,Title longer than 150 characters,Title,Major,Pass
+c4,Mould King 18001,T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c4,Mould King 18001,T5,"Spelling, brand case, numerals",Title,Minor,Fail
+c4,Mould King 18001,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Pass
+c4,Mould King 18001,S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c4,Mould King 18001,S2,Template meta description,SEO,Minor,Pass
+c4,Mould King 18001,S3,URL does not match the product,SEO,Major,Fail
+c4,Mould King 18001,D1,Description facts contradict the title or attributes,Description,Critical,Pass
+c4,Mould King 18001,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c4,Mould King 18001,D3,No specifications or package contents,Description,Major,Pass
+c4,Mould King 18001,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c4,Mould King 18001,D5,Toy: no age limit together with a specific hazard,Description,Critical,Fail
+c4,Mould King 18001,D6,No factual lead paragraph,Description,Minor,Pass
+c4,Mould King 18001,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Fail
+c4,Mould King 18001,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c4,Mould King 18001,A2,Attributes contradict the title,Attributes,Critical,Pass
+c4,Mould King 18001,A3,Values not in Ukrainian or without units,Attributes,Major,Pass
+c4,Mould King 18001,A4,Meaningless or merged attributes,Attributes,Major,Fail
+c4,Mould King 18001,P1,Main photo not on a light background,Photos,Critical,Pass
+c4,Mould King 18001,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c4,Mould King 18001,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c4,Mould King 18001,P4,Photo does not match the variant,Photos,Critical,Pass
+c4,Mould King 18001,P5,Fewer than 4 angles,Photos,Minor,Pass
+c4,Mould King 18001,P6,Photo without alt text,Photos,Minor,Pass
+c5,"JS Toys ""Flowers in a dome""",T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Fail
+c5,"JS Toys ""Flowers in a dome""",T2,Brand/model missing or inconsistent,Title,Critical,Fail
+c5,"JS Toys ""Flowers in a dome""",T3,Title longer than 150 characters,Title,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",T5,"Spelling, brand case, numerals",Title,Minor,Fail
+c5,"JS Toys ""Flowers in a dome""",I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Fail
+c5,"JS Toys ""Flowers in a dome""",S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c5,"JS Toys ""Flowers in a dome""",S2,Template meta description,SEO,Minor,Fail
+c5,"JS Toys ""Flowers in a dome""",S3,URL does not match the product,SEO,Major,Fail
+c5,"JS Toys ""Flowers in a dome""",D1,Description facts contradict the title or attributes,Description,Critical,Fail
+c5,"JS Toys ""Flowers in a dome""",D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c5,"JS Toys ""Flowers in a dome""",D3,No specifications or package contents,Description,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c5,"JS Toys ""Flowers in a dome""",D5,Toy: no age limit together with a specific hazard,Description,Critical,Fail
+c5,"JS Toys ""Flowers in a dome""",D6,No factual lead paragraph,Description,Minor,Fail
+c5,"JS Toys ""Flowers in a dome""",D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c5,"JS Toys ""Flowers in a dome""",A2,Attributes contradict the title,Attributes,Critical,Pass
+c5,"JS Toys ""Flowers in a dome""",A3,Values not in Ukrainian or without units,Attributes,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",A4,Meaningless or merged attributes,Attributes,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",P1,Main photo not on a light background,Photos,Critical,Pass
+c5,"JS Toys ""Flowers in a dome""",P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",P3,Watermark or store logo on the main photo,Photos,Major,Pass
+c5,"JS Toys ""Flowers in a dome""",P4,Photo does not match the variant,Photos,Critical,Pass
+c5,"JS Toys ""Flowers in a dome""",P5,Fewer than 4 angles,Photos,Minor,Fail
+c5,"JS Toys ""Flowers in a dome""",P6,Photo without alt text,Photos,Minor,Fail
+c6,"Mineworld ""Creeper Mine""",T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Pass
+c6,"Mineworld ""Creeper Mine""",T2,Brand/model missing or inconsistent,Title,Critical,Fail
+c6,"Mineworld ""Creeper Mine""",T3,Title longer than 150 characters,Title,Major,Pass
+c6,"Mineworld ""Creeper Mine""",T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c6,"Mineworld ""Creeper Mine""",T5,"Spelling, brand case, numerals",Title,Minor,Pass
+c6,"Mineworld ""Creeper Mine""",I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Pass
+c6,"Mineworld ""Creeper Mine""",S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c6,"Mineworld ""Creeper Mine""",S2,Template meta description,SEO,Minor,Pass
+c6,"Mineworld ""Creeper Mine""",S3,URL does not match the product,SEO,Major,Pass
+c6,"Mineworld ""Creeper Mine""",D1,Description facts contradict the title or attributes,Description,Critical,Fail
+c6,"Mineworld ""Creeper Mine""",D2,"Traces of another product: other models, brands, alt text",Description,Critical,Fail
+c6,"Mineworld ""Creeper Mine""",D3,No specifications or package contents,Description,Major,Pass
+c6,"Mineworld ""Creeper Mine""",D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c6,"Mineworld ""Creeper Mine""",D5,Toy: no age limit together with a specific hazard,Description,Critical,Fail
+c6,"Mineworld ""Creeper Mine""",D6,No factual lead paragraph,Description,Minor,Pass
+c6,"Mineworld ""Creeper Mine""",D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c6,"Mineworld ""Creeper Mine""",A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c6,"Mineworld ""Creeper Mine""",A2,Attributes contradict the title,Attributes,Critical,Pass
+c6,"Mineworld ""Creeper Mine""",A3,Values not in Ukrainian or without units,Attributes,Major,Pass
+c6,"Mineworld ""Creeper Mine""",A4,Meaningless or merged attributes,Attributes,Major,Fail
+c6,"Mineworld ""Creeper Mine""",P1,Main photo not on a light background,Photos,Critical,Pass
+c6,"Mineworld ""Creeper Mine""",P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c6,"Mineworld ""Creeper Mine""",P3,Watermark or store logo on the main photo,Photos,Major,Pass
+c6,"Mineworld ""Creeper Mine""",P4,Photo does not match the variant,Photos,Critical,Fail
+c6,"Mineworld ""Creeper Mine""",P5,Fewer than 4 angles,Photos,Minor,Pass
+c6,"Mineworld ""Creeper Mine""",P6,Photo without alt text,Photos,Minor,Pass
+c7,Gojo Satoru night lamp,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Fail
+c7,Gojo Satoru night lamp,T2,Brand/model missing or inconsistent,Title,Critical,Fail
+c7,Gojo Satoru night lamp,T3,Title longer than 150 characters,Title,Major,Pass
+c7,Gojo Satoru night lamp,T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c7,Gojo Satoru night lamp,T5,"Spelling, brand case, numerals",Title,Minor,Fail
+c7,Gojo Satoru night lamp,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Fail
+c7,Gojo Satoru night lamp,S1,"Meta title lacks type, brand and model",SEO,Minor,Fail
+c7,Gojo Satoru night lamp,S2,Template meta description,SEO,Minor,Pass
+c7,Gojo Satoru night lamp,S3,URL does not match the product,SEO,Major,Pass
+c7,Gojo Satoru night lamp,D1,Description facts contradict the title or attributes,Description,Critical,Pass
+c7,Gojo Satoru night lamp,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c7,Gojo Satoru night lamp,D3,No specifications or package contents,Description,Major,Fail
+c7,Gojo Satoru night lamp,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c7,Gojo Satoru night lamp,D6,No factual lead paragraph,Description,Minor,Fail
+c7,Gojo Satoru night lamp,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Fail
+c7,Gojo Satoru night lamp,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c7,Gojo Satoru night lamp,A2,Attributes contradict the title,Attributes,Critical,Fail
+c7,Gojo Satoru night lamp,A3,Values not in Ukrainian or without units,Attributes,Major,Fail
+c7,Gojo Satoru night lamp,A4,Meaningless or merged attributes,Attributes,Major,Pass
+c7,Gojo Satoru night lamp,P1,Main photo not on a light background,Photos,Critical,Pass
+c7,Gojo Satoru night lamp,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c7,Gojo Satoru night lamp,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c7,Gojo Satoru night lamp,P4,Photo does not match the variant,Photos,Critical,Pass
+c7,Gojo Satoru night lamp,P5,Fewer than 4 angles,Photos,Minor,Fail
+c7,Gojo Satoru night lamp,P6,Photo without alt text,Photos,Minor,Fail
+c8,4-in-1 laptop sleeve,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Fail
+c8,4-in-1 laptop sleeve,T2,Brand/model missing or inconsistent,Title,Critical,Fail
+c8,4-in-1 laptop sleeve,T3,Title longer than 150 characters,Title,Major,Pass
+c8,4-in-1 laptop sleeve,T4,"Not in Ukrainian, or hidden characters",Title,Major,Fail
+c8,4-in-1 laptop sleeve,T5,"Spelling, brand case, numerals",Title,Minor,Fail
+c8,4-in-1 laptop sleeve,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Fail
+c8,4-in-1 laptop sleeve,S1,"Meta title lacks type, brand and model",SEO,Minor,Fail
+c8,4-in-1 laptop sleeve,S2,Template meta description,SEO,Minor,Pass
+c8,4-in-1 laptop sleeve,S3,URL does not match the product,SEO,Major,Pass
+c8,4-in-1 laptop sleeve,D1,Description facts contradict the title or attributes,Description,Critical,Fail
+c8,4-in-1 laptop sleeve,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c8,4-in-1 laptop sleeve,D3,No specifications or package contents,Description,Major,Fail
+c8,4-in-1 laptop sleeve,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c8,4-in-1 laptop sleeve,D6,No factual lead paragraph,Description,Minor,Fail
+c8,4-in-1 laptop sleeve,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c8,4-in-1 laptop sleeve,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c8,4-in-1 laptop sleeve,A2,Attributes contradict the title,Attributes,Critical,Fail
+c8,4-in-1 laptop sleeve,A3,Values not in Ukrainian or without units,Attributes,Major,Pass
+c8,4-in-1 laptop sleeve,A4,Meaningless or merged attributes,Attributes,Major,Fail
+c8,4-in-1 laptop sleeve,P1,Main photo not on a light background,Photos,Critical,Pass
+c8,4-in-1 laptop sleeve,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c8,4-in-1 laptop sleeve,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c8,4-in-1 laptop sleeve,P4,Photo does not match the variant,Photos,Critical,Pass
+c8,4-in-1 laptop sleeve,P5,Fewer than 4 angles,Photos,Minor,Pass
+c8,4-in-1 laptop sleeve,P6,Photo without alt text,Photos,Minor,Pass
+c9,Attack Shark X3,T1,Title does not follow the formula: type + brand + model + key attributes,Title,Major,Fail
+c9,Attack Shark X3,T2,Brand/model missing or inconsistent,Title,Critical,Pass
+c9,Attack Shark X3,T3,Title longer than 150 characters,Title,Major,Pass
+c9,Attack Shark X3,T4,"Not in Ukrainian, or hidden characters",Title,Major,Pass
+c9,Attack Shark X3,T5,"Spelling, brand case, numerals",Title,Minor,Fail
+c9,Attack Shark X3,I1,"No GTIN, or no brand + manufacturer part number (MPN)",Identifiers,Major,Fail
+c9,Attack Shark X3,S1,"Meta title lacks type, brand and model",SEO,Minor,Pass
+c9,Attack Shark X3,S2,Template meta description,SEO,Minor,Pass
+c9,Attack Shark X3,S3,URL does not match the product,SEO,Major,Pass
+c9,Attack Shark X3,D1,Description facts contradict the title or attributes,Description,Critical,Pass
+c9,Attack Shark X3,D2,"Traces of another product: other models, brands, alt text",Description,Critical,Pass
+c9,Attack Shark X3,D3,No specifications or package contents,Description,Major,Fail
+c9,Attack Shark X3,D4,No manufacturer/brand or warranty period,Description,Major,Fail
+c9,Attack Shark X3,D6,No factual lead paragraph,Description,Minor,Pass
+c9,Attack Shark X3,D7,"Grammar, vocabulary errors, mixed alphabets",Description,Major,Pass
+c9,Attack Shark X3,A1,Mandatory subcategory attributes missing,Attributes,Major,Fail
+c9,Attack Shark X3,A2,Attributes contradict the title,Attributes,Critical,Pass
+c9,Attack Shark X3,A3,Values not in Ukrainian or without units,Attributes,Major,Fail
+c9,Attack Shark X3,A4,Meaningless or merged attributes,Attributes,Major,Pass
+c9,Attack Shark X3,P1,Main photo not on a light background,Photos,Critical,Pass
+c9,Attack Shark X3,P2,Photo smaller than 500×500 px,Photos,Major,Pass
+c9,Attack Shark X3,P3,Watermark or store logo on the main photo,Photos,Major,Fail
+c9,Attack Shark X3,P4,Photo does not match the variant,Photos,Critical,Fail
+c9,Attack Shark X3,P5,Fewer than 4 angles,Photos,Minor,Pass
+c9,Attack Shark X3,P6,Photo without alt text,Photos,Minor,Pass
