@@ -1,8 +1,8 @@
-# Product card creation at LoadUp: As-Is analysis
+# Product card creation at LoadUp: As-Is analysis and To-Be with Claude
 
 **Goal:** Create product cards faster and with fewer errors. Claude generates and validates the text, and a person makes the final decision.
 
-> **Note:** This page is Part 1 of 2: the As-Is analysis. Part 2 covers the To-Be process with Claude. It's in pilot now and will be added to this repository.
+> **Note:** Part 1 (sections 1–3) is the As-Is analysis: process, baseline audit and KPIs. Part 2 (section 4) is the To-Be process with Claude, two pilots, results and next improvements.
 
 | Item | Details |
 | --- | --- |
@@ -11,11 +11,11 @@
 | *Scope* | 9 live product cards in the Pop culture and gaming category |
 | *My role* | Author of this study. Previously a project manager and business analyst at LoadUp |
 | *Data* | Public product pages, desktop and mobile, audited on December 18, 2026 |
-| *Tools* | Claude for analysis, the audit, and To-Be prompts; BPMN for process models; a dashboard for baseline KPIs |
+| *Tools* | Claude for analysis, the audit, card generation and validation; BPMN for process models; dashboards for As-Is and To-Be KPIs |
 
 ## 1. Problem
 
-Creating a single product card at LoadUp takes **25 minutes on the site** (text, photos and video) plus **7 minutes in 1C** (the ERP). The work passes through four roles. Even so, the published cards are inconsistent and contain factual errors: brand and model don't match, descriptions are copied from other products, and attributes contradict the title.
+Creating a single product card at LoadUp takes **25 minutes on the site** (text and card fields) plus **7 minutes in 1C** (the ERP). Photos take another 10–20 minutes, depending on how many there are and how complex. The work passes through four roles. Even so, the published cards are inconsistent and contain factual errors: brand and model don't match, descriptions are copied from other products, and attributes contradict the title.
 
 The goal of the study is to cut creation time and error rate without lowering findability (views), by moving text generation and validation to Claude and keeping a human in the loop for decisions.
 
@@ -181,7 +181,7 @@ Severity: **Critical** means the buyer gets false information, so the card must 
 | Errors per card | **9.8** |
 | Cards with at least one Critical error | **6 of 9** |
 | Failures by severity | Critical 15 · Major 55 · Minor 18 |
-| Creation time | 25 min on the site + 7 min in 1C per card |
+| Creation time | 25 min on the site (text and card fields) + 7 min in 1C per card; photos +10–20 min |
 
 ### 3.3 Results per card
 
@@ -242,16 +242,79 @@ These are the errors a buyer acts on: a wrong model, a wrong power supply, a wro
 - [`data/as-is-audit-cards.csv`](data/as-is-audit-cards.csv): one row per card (points, failures by severity, compliance, photo count, description length, mobile layout)
 - [`data/as-is-audit-checks.csv`](data/as-is-audit-checks.csv): one row per check per card (228 rows)
 
-## 4. What comes next (Part 2)
+## 4. To-Be with Claude (Part 2)
 
-The To-Be process is being piloted on the same 9 products:
+**Result:** in chat mode a card takes **17–25 min instead of 32**, text checklist compliance rose from **58% to 97.5%**, and Critical errors fell from **13 to 0**. A person still makes every publishing decision.
 
-- The same 26-point checklist (section 3.1) is the acceptance standard for every new card.
-- The category manager adds the exact supplier link, variant, category, price and warranty period to the listing queue. Without an exact link the process stops.
-- **Prompt 1** builds the card from facts only. Packaging photos and the manufacturer's site take priority over the supplier page (AliExpress or Alibaba). It stops on conflicting data instead of guessing, writes alt text for every photo and runs a self-check against all 26 points.
-- **Prompt 2** runs in a new chat and validates the **21 text points**. It returns a verdict, error codes and questions; an error needs a quote from the card, otherwise it is a doubt for a person to decide. Claude also compares brand and model with the supplier data.
-- A person checks the final photo gallery against **P1–P5**. A card is published only when prompt 2 finds no Critical or Major errors and the photos pass.
-- Time and error rate will be measured against the baseline above.
+![To-Be dashboard](docs/to-be-dashboard.png)
+
+*Open [`docs/to-be-dashboard.html`](docs/to-be-dashboard.html) for the interactive version.*
+
+### 4.1 Terms: pilots and runs
+
+| Term | What it is | Cards |
+| --- | --- | --- |
+| **Pilot 1** | The 9 existing cards from the As-Is audit, written again with the To-Be flow, so the comparison is fair | 9 |
+| **Run 1** | First pass of Pilot 1, before the business rules: 31 questions for a person | 9 |
+| **Run 2** | Second pass of Pilot 1 with the optimization: Claude closes most questions itself by agreed business rules. 6 questions left, 3 cards stopped at step 0 | 9 |
+| **Pilot 2** | 2 new cards written with the final prompts and checked by the owner: no errors | 2 |
+
+### 4.2 To-Be process
+
+![To-Be BPMN](docs/to-be/img/to-be-bpmn.png)
+
+1. **Intake.** The purchaser adds brand, model, variant, exact supplier link, category and price. The storekeeper receives the product in 1C as before.
+2. **Step 0, before any text.** Claude checks that the link works, that brand and model match, and the franchise status in the registry. A failed check returns the card to purchasing or the store owner.
+3. **Prompt 1** writes the card from facts only, by source level (packaging, manufacturer, supplier). It closes routine questions by business rules and runs a 26-point self-check. The description follows a fixed structure: intro, 4–5 feature blocks with photos, who it is for, with SEO keys.
+4. **Photos, in parallel.** The content manager retouches photos by hand against P1–P5. AI retouching is not piloted; it is in next improvements.
+5. **Prompt 2** runs in a separate chat with its own skill set. It re-checks key facts against the manufacturer page, the supplier page and 2–3 competitor sites, then checks 21 text points, description structure (ST1–ST4) and SEO keys (K1–K4).
+6. **Publishing.** The content manager copies the card to Horoshop. Every 5th card gets a full spot check by the warehouse manager. A card is published only with no Critical or Major errors and photos that pass P1–P5.
+
+### 4.3 Time per card
+
+| | As-Is | To-Be, chat mode now | To-Be, with API import |
+| --- | --- | --- | --- |
+| Text and card fields | 25 min on the site | Claude + check 0–5 min + transfer 5–8 min | Claude + check 0–5 min |
+| 1C | 7 min | 7 min | 7 min |
+| **Total** | **32 min** | **17–25 min** | **10–15 min** |
+| Photos (separate line) | +10–20 min by hand | +10–20 min by hand | AI retouching (next improvement) |
+
+### 4.4 Error catalog
+
+The 26-point checklist grew to **34 codes**: 8 new codes check description structure (ST1–ST4) and SEO keys (K1–K4). The full catalog with severity is on the To-Be dashboard.
+
+### 4.5 Cost
+
+Estimate: Claude API about $0.3–0.5 per card (prompts 1–2 with web search), photo processing about $0.60 per card (Photoroom API). **Under $1.2 per card.**
+
+### 4.6 Pilot limitations
+
+- Times are estimates: As-Is by the owner, To-Be from the pilot. A 30-card timed test will confirm them.
+- Small sample: 9 + 2 cards. Zero Critical errors in 30 cards would put the true rate below 10% with 95% confidence.
+- The same model writes and checks. Prompt 2 runs in a separate chat with independent fact sources, and a person spot-checks every 5th card.
+- Photos were not part of the pilot; they stay manual.
+- Views are not measured: they need the cards live on the site.
+
+### 4.7 Next improvements
+
+1. **Test and measurement.** 30 new cards, timed per stage; the warehouse manager checks every card during the test.
+2. **AI photo retouching** instead of manual work by the content manager.
+3. **Web app and API import.** The card goes to Horoshop as JSON through `catalog/import`, as a hidden product: 17–25 → 10–15 min. Needs a paid tariff and field mapping from 2–3 exported products.
+4. **1C import** instead of 7 min of manual entry.
+5. **Google Shopping** free listings, which give a real views metric.
+
+![Card import via API](docs/to-be/img/api-import-bpmn.png)
+
+### 4.8 Documents and data
+
+| File | What it holds |
+| --- | --- |
+| [`docs/to-be/to-be-process.md`](docs/to-be/to-be-process.md) | To-Be logic: process, sources, step 0, franchise registry, Claude Project setup, next improvements |
+| [`docs/to-be/prompts.md`](docs/to-be/prompts.md) | Project instructions, prompt 1 and prompt 2, full texts |
+| [`docs/to-be/pilot-1-existing-cards.md`](docs/to-be/pilot-1-existing-cards.md) | Pilot 1: 9 existing cards, Run 1 and Run 2 |
+| [`docs/to-be/pilot-2-new-cards.md`](docs/to-be/pilot-2-new-cards.md) | Pilot 2: 2 new cards checked by a person, final texts |
+| [`docs/to-be-dashboard.html`](docs/to-be-dashboard.html) | To-Be results dashboard |
+| [`data/to-be-results.csv`](data/to-be-results.csv) | To-Be results per card |
 
 ---
-*All product data comes from publicly available pages of loadup.com.ua as of December 18, 2026. No NDA applies to this work.*
+*All product data comes from publicly available pages of loadup.com.ua (As-Is audit of December 18, 2026; To-Be pilots of December 22–23, 2026). No NDA applies to this work. Card texts are in Ukrainian, as published on the site.*
